@@ -9,6 +9,6 @@ listener.addActionListener(actions.DO_THIS, (thing) => {
   console.log(`doing ${thing}`)
 })
 
-// and don't forget to remove listeners when you're done
+/* ... and don't forget to remove listeners when you're done */
 listener.removeAllActionListeners()
 ```
